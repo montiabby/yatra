@@ -1,0 +1,8 @@
+{
+  "name": "Jai Jagannath - Rath Yatra Seva",
+  "description": "A global spiritual participation platform for the sacred Rath Yatra on July 16, 2026, offering verified Seva tiers to devotees worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

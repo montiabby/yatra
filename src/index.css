@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Tiro+Devanagari+Sanskrit&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap');
+
+@theme {
+  --font-sans: "Crimson Pro", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+  --font-hindi: "Tiro Devanagari Sanskrit", serif;
+
+  --color-maroon: #6B1A1A;
+  --color-maroon-deep: #4A0E0E;
+  --color-maroon-light: #8B2E2E;
+  --color-vermilion: #C41E3A;
+  --color-gold: #C9960A;
+  --color-gold-light: #E8B84B;
+  --color-gold-pale: #F5DFA0;
+  --color-gold-muted: #D4A843;
+  --color-cream: #FAF6EE;
+  --color-cream-dark: #F0E8D5;
+  --color-offwhite: #FDF9F3;
+  --color-ocean: #2B5797;
+
+  --text-dark: #1A0A0A;
+  --text-mid: #4A2020;
+  --text-muted: #7A5050;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-dark font-sans antialiased;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold text-maroon-deep;
+  }
+}
+
+.reveal-fade {
+  @apply opacity-0 translate-y-6 transition-all duration-700 ease-out;
+}
+
+.reveal-fade.visible {
+  @apply opacity-100 translate-y-0;
+}
+
